@@ -7,7 +7,7 @@ $data = mysqli_query($conn, "SELECT * FROM aset");
 <html>
 <head>
     <title>Manajemen Aset Sekolah</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
